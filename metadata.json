@@ -1,0 +1,42 @@
+{
+  "theme": "Online games and their impacts",
+  "type": "debate",
+  "languageStyle": "informal",
+  "introMusic": false,
+
+  "participants": {
+    "count": 2,
+    "names": [
+      "XXX",
+      "YYY"
+    ]
+  },
+
+  "structure": {
+    "title": "generate yourself",
+
+    "opening": "introduce the participants, present the debate topic, and establish opposing viewpoints about online games and their real-life impact",
+
+    "development": "present at least 2 arguments discussing cognitive benefits, teamwork, addiction mechanics, excessive screen time, online communities, and social or psychological risks",
+
+    "conclusion": "end the debate with a balanced reflection, final remarks, and a farewell"
+  },
+
+  "instructions": {
+    "characteristics": [
+      "natural spoken language",
+      "informal podcast-style dialogue",
+      "clear beginning, middle, and ending",
+      "balanced arguments between positive and negative perspectives",
+      "short dynamic exchanges between participants"
+    ],
+
+    "structureOrder": [
+      "opening",
+      "development",
+      "conclusion"
+    ],
+
+    "task": "produce a podcast debate script based on the selected structure and topic"
+  }
+}
